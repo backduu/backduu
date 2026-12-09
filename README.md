@@ -83,10 +83,16 @@ Docker · Docker Compose · Git · GitHub Actions · GitLab · SVN · Gradle · 
 ---
 
 ## 📂 Featured Projects
+### 🧠 NoteQuiz
+**Notion 학습 노트 기반 로컬 LLM 복습 퀴즈 플랫폼**
+`In Progress` · Notion에 정리한 공부 문서를 로컬 LLM(Ollama)으로 객관식 퀴즈로 만들어 복습하는 개인 프로젝트
+
+- **Stack**: Spring Boot, H2, Vue.js, Notion API, Ollama (Local LLM)
+- **Focus**: 외부 API 연동 설계, LLM Structured Output 검증, 문서 변경 감지 기반 퀴즈 캐싱
 
 ### 🎵 MusicNote-Store
 **AI 챗봇 기반 음반/악보 전자상거래 플랫폼**
-`In Progress` · 애자일 방식으로 점진적으로 기능을 확장하며 안정적인 커머스 인프라를 구축하는 개인 프로젝트
+`On Hold` · 애자일 방식으로 점진적으로 기능을 확장하며 안정적인 커머스 인프라를 구축하는 개인 프로젝트
 
 - **Stack**: Spring Boot, Oracle, Vue.js, TypeScript, AI Integration
 - **Focus**: 도메인 모델링, 컴포넌트 재사용 설계, Docker 기반 DB 인프라 구성
@@ -94,7 +100,7 @@ Docker · Docker Compose · Git · GitHub Actions · GitLab · SVN · Gradle · 
 
 ### 🚢 MarineGIS-PORTMIS
 **CesiumJS & PostGIS 기반 3D 해양 관제 및 디지털 트윈 웹 프로젝트**
-PORTMIS(해운항만물류정보시스템) 공공 API와 Cesium 3D 엔진을 활용한 실시간 선박 관제 및 해양공간정보 서비스
+`In Progress` · PORTMIS(해운항만물류정보시스템) 공공 API와 Cesium 3D 엔진을 활용한 실시간 선박 관제 및 해양공간정보 서비스
 
 - **Stack**: Spring Boot, Spring Security, Spring Batch, PostGIS, GeoServer, Vue 3, Pinia, TypeScript, **CesiumJS**
 - **Key Features**: 
