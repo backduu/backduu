@@ -113,7 +113,7 @@ Docker · Docker Compose · Git · GitHub Actions · GitLab · SVN · Gradle · 
 
 <div align="center">
 
-📧 **Contact**: qorengus532@naver.com
+📧 **Contact**: power4290@gmail.com
 
 **Geospatial × Fullstack 영역에서 의미 있는 문제를 함께 풀어갈 기회를 찾고 있습니다.**
 
