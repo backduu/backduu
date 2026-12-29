@@ -83,12 +83,6 @@ Docker · Docker Compose · Git · GitHub Actions · GitLab · SVN · Gradle · 
 ---
 
 ## 📂 Featured Projects
-### 🧠 NoteQuiz
-**Notion 학습 노트 기반 로컬 LLM 복습 퀴즈 플랫폼**
-`In Progress` · Notion에 정리한 공부 문서를 로컬 LLM(Ollama)으로 객관식 퀴즈로 만들어 복습하는 개인 프로젝트
-
-- **Stack**: Spring Boot, H2, Vue.js, Notion API, Ollama (Local LLM)
-- **Focus**: 외부 API 연동 설계, LLM Structured Output 검증, 문서 변경 감지 기반 퀴즈 캐싱
 
 ### 🎵 MusicNote-Store
 **AI 챗봇 기반 음반/악보 전자상거래 플랫폼**
