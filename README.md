@@ -93,14 +93,38 @@ Docker · Docker Compose · Git · GitHub Actions · GitLab · SVN · Gradle · 
 - [Backend](https://github.com/backduu/MusicNote-Store-Backend) · [Frontend](https://github.com/backduu/MusicNote-Store-Frontend) · [Admin](https://github.com/backduu/MusicNote-Store-admin)
 
 ### 🚢 MarineGIS-PORTMIS
-**CesiumJS & PostGIS 기반 3D 해양 관제 및 디지털 트윈 웹 프로젝트**
-`In Progress` · PORTMIS(해운항만물류정보시스템) 공공 API와 Cesium 3D 엔진을 활용한 실시간 선박 관제 및 해양공간정보 서비스
+**CesiumJS 기반 3D 해양 GIS 웹 (토이 프로젝트)**
+`In Progress` · 한국 해역의 해수면 온도를 3D 지구본에서 탐색하고, 향후 PORTMIS 공공 API를 연동해 항만 정보까지 시각화하는 서비스
 
-- **Stack**: Spring Boot, Spring Security, Spring Batch, PostGIS, GeoServer, Vue 3, Pinia, TypeScript, **CesiumJS**
-- **Key Features**: 
-  - CesiumJS 기반 3D 해상 지형 및 실시간 선박 궤적(CZML) 시각화
-  - PostGIS 공간 쿼리를 통한 선박 위치/항로 연산 및 GeoServer 레이어 연동
-  - PORTMIS 공공 API 연동 및 Spring Batch 기반 위치 데이터 주기적 수집
+#### Stack
+| 구분 | 기술 | 상태 |
+|---|---|---|
+| Frontend | Vue 3, TypeScript, CesiumJS, Pinia, Tailwind CSS, Vite | 사용 중 |
+| Data | Python (NetCDF 전처리), Node.js (시계열 파일 생성) | 사용 중 |
+| Backend | Java, Spring Boot, Spring Security, Spring Batch | 예정 |
+| Database / GIS | PostgreSQL + PostGIS, GeoServer | 예정 |
+| Infra | Docker, Docker Compose, Nginx | 예정 |
+| CI/CD | GitHub Actions | 예정 |
+
+#### Key Features
+- 2020–2025년 일별 표층 수온 지도 (날짜 슬라이더, 재생)
+- 전일 대비 기준(기본 0.5°C) 이상 변한 해역을 윤곽 영역으로 표시
+- 지도 클릭 지점의 수온, 전일 대비, 6년 수온 그래프
+- 주요 항만 5곳 마커 표시
+
+#### Implementation
+- NetCDF 자료를 월별 Int16 바이너리로 변환해 백엔드 없이 제공
+- HTTP Range 요청으로 클릭한 지점의 시계열만 내려받기
+
+#### Planned
+- PORTMIS 공공 API 연동: 항만별 입출항 정보 시각화
+- 항만 마커 클릭 시 수온과 운영 현황 카드
+- 해양 단면 보기, 6년 평균 대비
+- 선박 위치·궤적 시각화
+- Docker Compose로 전체 서비스를 한 번에 실행
+
+#### Data
+Copernicus Marine Service 재분석 자료 (저장소에는 포함하지 않음)
 - [Backend](https://github.com/backduu/MarineGIS_PORTMIS_WebService_BE) · [Frontend](https://github.com/backduu/MarineGIS_PORTMIS_WebService_FE)
 
 ---
